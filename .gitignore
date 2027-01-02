@@ -4,3 +4,12 @@ build/
 .env
 .env.local
 .DS_Store
+
+# Pendo build tracking: generated per build. The manifest is private and must
+# never be committed or published.
+.pendo-build/
+web/src/pendo-build.js
+
+# TypeScript incremental build output from `tsc -b`. Ignored so it doesn't mark
+# the next build's source snapshot as modified.
+*.tsbuildinfo
